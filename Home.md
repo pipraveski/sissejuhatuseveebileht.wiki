@@ -1,0 +1,1 @@
+Veebileht on mõeldud abistama sind kui soovid mängida videomängu Valorant, kuid ei tea, mida sa teha saad.
