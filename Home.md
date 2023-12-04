@@ -5,3 +5,6 @@ Infot saad leida leida nii relvade, agentide ja nende võimete, kui ka üldiselt
 
 
 Lisaks võid veebilehelt leida allalaadimislingi mängu jaoks.
+
+
+Siin on kõik veebilehe komponendid.
